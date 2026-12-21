@@ -1,9 +1,9 @@
 cask "android-cli-gui" do
   arch arm: "macos-arm64", intel: "macos-x86_64"
 
-  version "0.1.5"
-  sha256 arm:   "d03ed25a273b593cf9e94c54647bd57be27b7ba992a91d53c8d3e98056c1cccf",
-         intel: "b392b3fc9aea9a08b936ff408a0312fad003caaca9880dc578ae5ad582f5153c"
+  version "0.1.6"
+  sha256 arm:   "693257f4884cd0f14ff15e02034082481894da5cca5734c99a7127d0bd48e53c",
+         intel: "3ee97263a20311972fa03ce505eda2ace7a08199084249247d02b37e35dbbfe4"
 
   url "https://github.com/RayhanHamada/android-cli-gui/releases/download/v#{version}/android-cli-gui-v#{version}-#{arch}.dmg"
   name "Android CLI GUI"
